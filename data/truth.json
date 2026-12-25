@@ -1,0 +1,87 @@
+{
+  "2026-06": {
+    "net_sales": 147856000,
+    "orders": 3482,
+    "planted": {
+      "_lost_sales": 424600,
+      "duplicate line removed": 45,
+      "footer row removed": 1,
+      "price filled from catalogue": 40,
+      "quantity rebuilt from total": 37,
+      "set aside: date outside the month": 8,
+      "set aside: quantity and total missing": 11,
+      "test sale removed": 4,
+      "void line removed": 92
+    }
+  },
+  "2026-07": {
+    "net_sales": 161196400,
+    "orders": 3629,
+    "planted": {
+      "_lost_sales": 494000,
+      "duplicate line removed": 38,
+      "price filled from catalogue": 43,
+      "quantity rebuilt from total": 28,
+      "set aside: date outside the month": 8,
+      "set aside: quantity and total missing": 12,
+      "test sale removed": 6,
+      "void line removed": 95
+    }
+  },
+  "2026-08": {
+    "net_sales": 166684100,
+    "orders": 3867,
+    "planted": {
+      "_lost_sales": 287100,
+      "duplicate line removed": 58,
+      "price filled from catalogue": 39,
+      "quantity rebuilt from total": 33,
+      "set aside: date outside the month": 6,
+      "set aside: quantity and total missing": 6,
+      "test sale removed": 3,
+      "void line removed": 105
+    }
+  },
+  "2026-09": {
+    "net_sales": 153951800,
+    "orders": 3579,
+    "planted": {
+      "_lost_sales": 508800,
+      "duplicate line removed": 41,
+      "price filled from catalogue": 34,
+      "quantity rebuilt from total": 35,
+      "set aside: date outside the month": 5,
+      "set aside: quantity and total missing": 12,
+      "test sale removed": 4,
+      "void line removed": 95
+    }
+  },
+  "2026-10": {
+    "net_sales": 171504600,
+    "orders": 3939,
+    "planted": {
+      "_lost_sales": 422100,
+      "duplicate line removed": 43,
+      "price filled from catalogue": 42,
+      "quantity rebuilt from total": 39,
+      "set aside: date outside the month": 5,
+      "set aside: quantity and total missing": 8,
+      "test sale removed": 6,
+      "void line removed": 102
+    }
+  },
+  "2026-11": {
+    "net_sales": 154432500,
+    "orders": 3633,
+    "planted": {
+      "_lost_sales": 106000,
+      "duplicate line removed": 45,
+      "price filled from catalogue": 34,
+      "quantity rebuilt from total": 31,
+      "set aside: date outside the month": 1,
+      "set aside: quantity and total missing": 4,
+      "test sale removed": 5,
+      "void line removed": 62
+    }
+  }
+}
